@@ -4,8 +4,8 @@
 + No Documantation Yet
 
 ## Duno GUI
-+ [Example Code](https://github.com/DunoGameEngine/Duno/wiki/DunoGUI/Examples)
-+ Window
++ [Example Code](https://github.com/DunoGameEngine/Duno/wiki/DunoGUI_Examples)
++ [Window](https://github.com/DunoGameEngine/Duno/wiki/DunoGUI_Window)
 + Widgets
  + Label
  + Button
