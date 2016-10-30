@@ -9,6 +9,9 @@
 > ### Description
 This will just set the windows information
 
+> ### Example
+    DunoWindow* window = new DunoWindow(800, 600, "Example Window");
+
 ## initWindow
 > ### Arguments
 + None
