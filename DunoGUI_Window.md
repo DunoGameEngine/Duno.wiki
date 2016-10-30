@@ -19,9 +19,15 @@ This will just set the windows information
 > ### Description
 This will create and register the window to the OS (Windows)
 
+> ### Example
+    window->initWindow();
+
 ## addWidget
 > ### Arguments
 + widget - The DunoWidget object the will be added to the window
 
 > ### Description
 Adds a wedgit to be rendered to the window
+
+> ### Example
+    window->addWidget(button);
