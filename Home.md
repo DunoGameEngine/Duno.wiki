@@ -8,4 +8,4 @@
 + [Window](https://github.com/DunoGameEngine/Duno/wiki/DunoGUI_Window)
 + Widgets
  + Label
- + Button
+ + [Button](https://github.com/DunoGameEngine/Duno/wiki/DunoGUI_Button)
